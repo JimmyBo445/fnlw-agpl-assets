@@ -1,0 +1,1865 @@
+[
+{
+"id": "19th_century_rural_people_shirt",
+"name": "19th century rural people shirt",
+"slot": "top",
+"license": "AGPL-3.0",
+"author": "javherre",
+"source": "MakeHuman legacy AGPL master pack (19th_century_rural_people_shirt)",
+"trim": true
+},
+{
+"id": "3d_glasses",
+"name": "3D Glasses",
+"slot": "head",
+"license": "AGPL-3.0",
+"author": "EWS",
+"source": "MakeHuman legacy AGPL master pack (3d_glasses)",
+"trim": true,
+"keepHair": true
+},
+{
+"id": "ankhcollar",
+"name": "Ankh collar",
+"slot": "head",
+"license": "AGPL-3.0",
+"author": "MakeHuman community",
+"source": "MakeHuman legacy AGPL master pack (ankhcollar)",
+"trim": false,
+"keepHair": true
+},
+{
+"id": "arabic_dress",
+"name": "Arabic dress",
+"slot": "outfit",
+"license": "AGPL-3.0",
+"author": "naim_abbassi",
+"source": "MakeHuman legacy AGPL master pack (arabic_dress)",
+"trim": true
+},
+{
+"id": "arabic_male_gown_abaya",
+"name": "Arabic Male gown Abaya",
+"slot": "outfit",
+"license": "AGPL-3.0",
+"author": "abumeqbel",
+"source": "MakeHuman legacy AGPL master pack (arabic_male_gown_abaya)",
+"trim": true
+},
+{
+"id": "arabic_male_head_cover_3eqal",
+"name": "Arabic Male Head Cover '3eqal'",
+"slot": "head",
+"license": "AGPL-3.0",
+"author": "abumeqbel",
+"source": "MakeHuman legacy AGPL master pack (arabic_male_head_cover_3eqal)",
+"trim": false
+},
+{
+"id": "bag_on_head",
+"name": "Bag on the head",
+"slot": "head",
+"license": "AGPL-3.0",
+"author": "jujube",
+"source": "MakeHuman legacy AGPL master pack (bag_on_head)",
+"trim": false
+},
+{
+"id": "ballet_tights",
+"name": "Ballet tights",
+"slot": "bottom",
+"license": "AGPL-3.0",
+"author": "punkduck",
+"source": "MakeHuman legacy AGPL master pack (ballet_tights)",
+"trim": false
+},
+{
+"id": "bandeau_bra",
+"name": "Bandeau bra",
+"slot": "top",
+"license": "AGPL-3.0",
+"author": "punkduck",
+"source": "MakeHuman legacy AGPL master pack (bandeau_bra)",
+"trim": true
+},
+{
+"id": "baseuniform",
+"name": "Uniform",
+"slot": "outfit",
+"license": "AGPL-3.0",
+"author": "MakeHuman community",
+"source": "MakeHuman legacy AGPL master pack (baseuniform)",
+"trim": false
+},
+{
+"id": "beach_poncho_rain_slicker",
+"name": "Beach Poncho (Rain Slicker)",
+"slot": "top",
+"license": "AGPL-3.0",
+"author": "brkurt",
+"source": "MakeHuman legacy AGPL master pack (beach_poncho_rain_slicker)",
+"trim": false
+},
+{
+"id": "beach_volley_swimsuit",
+"name": "Beach volley swimsuit",
+"slot": "outfit",
+"license": "AGPL-3.0",
+"author": "duarteemerich",
+"source": "MakeHuman legacy AGPL master pack (beach_volley_swimsuit)",
+"trim": true
+},
+{
+"id": "beard_sigmund_wip",
+"name": "Pointed beard",
+"slot": "head",
+"license": "AGPL-3.0",
+"author": "grinsegold",
+"source": "MakeHuman legacy AGPL master pack (beard_sigmund_wip)",
+"trim": true,
+"keepHair": true
+},
+{
+"id": "bellcollar",
+"name": "Bell collar",
+"slot": "head",
+"license": "AGPL-3.0",
+"author": "MakeHuman community",
+"source": "MakeHuman legacy AGPL master pack (bellcollar)",
+"trim": false,
+"keepHair": true
+},
+{
+"id": "big_desert_poncho",
+"name": "Big Desert Poncho",
+"slot": "top",
+"license": "AGPL-3.0",
+"author": "brkurt",
+"source": "MakeHuman legacy AGPL master pack (big_desert_poncho)",
+"trim": false
+},
+{
+"id": "black_blouse",
+"name": "Black Blouse",
+"slot": "top",
+"license": "AGPL-3.0",
+"author": "reizibarrientos",
+"source": "MakeHuman legacy AGPL master pack (black_blouse)",
+"trim": false
+},
+{
+"id": "blindfold",
+"name": "Blindfold",
+"slot": "head",
+"license": "AGPL-3.0",
+"author": "FreezyChan",
+"source": "MakeHuman legacy AGPL master pack (blindfold)",
+"trim": false,
+"keepHair": true
+},
+{
+"id": "blouse",
+"name": "Blouse",
+"slot": "top",
+"license": "AGPL-3.0",
+"author": "williamb",
+"source": "MakeHuman legacy AGPL master pack (blouse)",
+"trim": true
+},
+{
+"id": "boiled_leather_bodice",
+"name": "Boiled Leather Bodice",
+"slot": "top",
+"license": "AGPL-3.0",
+"author": "brkurt",
+"source": "MakeHuman legacy AGPL master pack (boiled_leather_bodice)",
+"trim": false
+},
+{
+"id": "bootcut_jeans",
+"name": "Bootcut Jeans",
+"slot": "bottom",
+"license": "AGPL-3.0",
+"author": "vitalemarco",
+"source": "MakeHuman legacy AGPL master pack (bootcut_jeans)",
+"trim": true
+},
+{
+"id": "bottom_braces",
+"name": "Bottom Braces",
+"slot": "bottom",
+"license": "AGPL-3.0",
+"author": "callharvey3d",
+"source": "MakeHuman legacy AGPL master pack (bottom_braces)",
+"trim": true
+},
+{
+"id": "braces_top",
+"name": "Braces Top",
+"slot": "top",
+"license": "AGPL-3.0",
+"author": "callharvey3d",
+"source": "MakeHuman legacy AGPL master pack (braces_top)",
+"trim": true
+},
+{
+"id": "bronze_age_female_clothes",
+"name": "Bronze Age female clothes",
+"slot": "outfit",
+"license": "AGPL-3.0",
+"author": "Aethelraed_Unraed",
+"source": "MakeHuman legacy AGPL master pack (bronze_age_female_clothes)",
+"trim": true
+},
+{
+"id": "bsom_astronaut_belt",
+"name": "Astronaut Belt",
+"slot": "outfit",
+"license": "AGPL-3.0",
+"author": "kwnet_at",
+"source": "MakeHuman legacy AGPL master pack (bsom_astronaut_belt)",
+"trim": true
+},
+{
+"id": "bsom_astronaut_boots",
+"name": "Astronaut Boots",
+"slot": "shoes",
+"license": "AGPL-3.0",
+"author": "kwnet_at",
+"source": "MakeHuman legacy AGPL master pack (bsom_astronaut_boots)",
+"trim": true
+},
+{
+"id": "bsom_astronaut_fusee",
+"name": "Astronaut rocket pack",
+"slot": "outfit",
+"license": "AGPL-3.0",
+"author": "kwnet_at",
+"source": "MakeHuman legacy AGPL master pack (bsom_astronaut_fusee)",
+"trim": true
+},
+{
+"id": "bsom_astronaut_gloves",
+"name": "Astronaut Gloves",
+"slot": "gloves",
+"license": "AGPL-3.0",
+"author": "kwnet_at",
+"source": "MakeHuman legacy AGPL master pack (bsom_astronaut_gloves)",
+"trim": true
+},
+{
+"id": "bsom_astronaut_helmet",
+"name": "Astronaut Helmet",
+"slot": "head",
+"license": "AGPL-3.0",
+"author": "kwnet_at",
+"source": "MakeHuman legacy AGPL master pack (bsom_astronaut_helmet)",
+"trim": true
+},
+{
+"id": "bsom_astronaut_jacket",
+"name": "Astronaut Jacket",
+"slot": "top",
+"license": "AGPL-3.0",
+"author": "kwnet_at",
+"source": "MakeHuman legacy AGPL master pack (bsom_astronaut_jacket)",
+"trim": true
+},
+{
+"id": "bsom_astronaut_trousers",
+"name": "Astronaut Trousers",
+"slot": "bottom",
+"license": "AGPL-3.0",
+"author": "kwnet_at",
+"source": "MakeHuman legacy AGPL master pack (bsom_astronaut_trousers)",
+"trim": true
+},
+{
+"id": "bsom_austronaut_rucksack",
+"name": "Astronaut pack",
+"slot": "outfit",
+"license": "AGPL-3.0",
+"author": "kwnet_at",
+"source": "MakeHuman legacy AGPL master pack (bsom_austronaut_rucksack)",
+"trim": true
+},
+{
+"id": "burqa",
+"name": "Burqa",
+"slot": "outfit",
+"license": "AGPL-3.0",
+"author": "grinsegold",
+"source": "MakeHuman legacy AGPL master pack (burqa)",
+"trim": false
+},
+{
+"id": "cargo_pants",
+"name": "Cargo Pants",
+"slot": "bottom",
+"license": "AGPL-3.0",
+"author": "brkurt",
+"source": "MakeHuman legacy AGPL master pack (cargo_pants)",
+"trim": false
+},
+{
+"id": "casco_caballero_templario_templar_knight_helmet",
+"name": "Knight helmet",
+"slot": "head",
+"license": "AGPL-3.0",
+"author": "javherre",
+"source": "MakeHuman legacy AGPL master pack (casco_caballero_templario_templar_knight_helmet)",
+"trim": true
+},
+{
+"id": "celtic_princess_one",
+"name": "Celtic Princess One",
+"slot": "outfit",
+"license": "AGPL-3.0",
+"author": "brkurt",
+"source": "MakeHuman legacy AGPL master pack (celtic_princess_one)",
+"trim": true
+},
+{
+"id": "chain_mail_belt_one",
+"name": "Chain Mail Belt One",
+"slot": "outfit",
+"license": "AGPL-3.0",
+"author": "brkurt",
+"source": "MakeHuman legacy AGPL master pack (chain_mail_belt_one)",
+"trim": false
+},
+{
+"id": "collar02",
+"name": "Collar",
+"slot": "head",
+"license": "AGPL-3.0",
+"author": "MakeHuman community",
+"source": "MakeHuman legacy AGPL master pack (collar02)",
+"trim": true,
+"keepHair": true
+},
+{
+"id": "combat_boots",
+"name": "Combat boots",
+"slot": "shoes",
+"license": "AGPL-3.0",
+"author": "learning",
+"source": "MakeHuman legacy AGPL master pack (combat_boots)",
+"trim": false
+},
+{
+"id": "comic_outfit",
+"name": "Comic outfit",
+"slot": "outfit",
+"license": "AGPL-3.0",
+"author": "williamb",
+"source": "MakeHuman legacy AGPL master pack (comic_outfit)",
+"trim": true
+},
+{
+"id": "conquistadorbodyarmor",
+"name": "Conquistador armour",
+"slot": "outfit",
+"license": "AGPL-3.0",
+"author": "MakeHuman community",
+"source": "MakeHuman legacy AGPL master pack (conquistadorbodyarmor)",
+"trim": false
+},
+{
+"id": "corinthianhelmet",
+"name": "Corinthian helmet",
+"slot": "head",
+"license": "AGPL-3.0",
+"author": "MakeHuman community",
+"source": "MakeHuman legacy AGPL master pack (corinthianhelmet)",
+"trim": true
+},
+{
+"id": "dandylionheadflower",
+"name": "Head flower",
+"slot": "head",
+"license": "AGPL-3.0",
+"author": "JALdMIC",
+"source": "MakeHuman legacy AGPL master pack (dandylionheadflower)",
+"trim": false,
+"keepHair": true
+},
+{
+"id": "demonhorns",
+"name": "Demon horns",
+"slot": "head",
+"license": "AGPL-3.0",
+"author": "MakeHuman community",
+"source": "MakeHuman legacy AGPL master pack (demonhorns)",
+"trim": false,
+"keepHair": true
+},
+{
+"id": "demontail",
+"name": "Demon tail",
+"slot": "outfit",
+"license": "AGPL-3.0",
+"author": "MakeHuman community",
+"source": "MakeHuman legacy AGPL master pack (demontail)",
+"trim": false
+},
+{
+"id": "denim_skirt",
+"name": "Denim Skirt",
+"slot": "bottom",
+"license": "AGPL-3.0",
+"author": "reizibarrientos",
+"source": "MakeHuman legacy AGPL master pack (denim_skirt)",
+"trim": false
+},
+{
+"id": "dogcollar",
+"name": "Spiked collar",
+"slot": "head",
+"license": "AGPL-3.0",
+"author": "MakeHuman community",
+"source": "MakeHuman legacy AGPL master pack (dogcollar)",
+"trim": true,
+"keepHair": true
+},
+{
+"id": "dress_mini_01",
+"name": "Dress Mini 01",
+"slot": "outfit",
+"license": "AGPL-3.0",
+"author": "frankyaye",
+"source": "MakeHuman legacy AGPL master pack (dress_mini_01)",
+"trim": true
+},
+{
+"id": "dress_mini_02",
+"name": "Dress Mini 02",
+"slot": "outfit",
+"license": "AGPL-3.0",
+"author": "frankyaye",
+"source": "MakeHuman legacy AGPL master pack (dress_mini_02)",
+"trim": true
+},
+{
+"id": "dress_mini_03",
+"name": "Dress Mini 03",
+"slot": "outfit",
+"license": "AGPL-3.0",
+"author": "frankyaye",
+"source": "MakeHuman legacy AGPL master pack (dress_mini_03)",
+"trim": true
+},
+{
+"id": "dudoc_balletflat1",
+"name": "Ballet flats",
+"slot": "shoes",
+"license": "AGPL-3.0",
+"author": "DressUpDoc",
+"source": "MakeHuman legacy AGPL master pack (dudoc_balletflat1)",
+"trim": true
+},
+{
+"id": "dudoc_domsjeans1",
+"name": "Jeans",
+"slot": "bottom",
+"license": "AGPL-3.0",
+"author": "DressUpDoc",
+"source": "MakeHuman legacy AGPL master pack (dudoc_domsjeans1)",
+"trim": true
+},
+{
+"id": "dudoc_maryjane1",
+"name": "Mary Janes",
+"slot": "shoes",
+"license": "AGPL-3.0",
+"author": "DressUpDoc",
+"source": "MakeHuman legacy AGPL master pack (dudoc_maryjane1)",
+"trim": true
+},
+{
+"id": "dudoc_sandals1",
+"name": "Sandals",
+"slot": "shoes",
+"license": "AGPL-3.0",
+"author": "DressUpDoc",
+"source": "MakeHuman legacy AGPL master pack (dudoc_sandals1)",
+"trim": true
+},
+{
+"id": "dutch_baby_bonnet",
+"name": "Dutch Baby Bonnet",
+"slot": "head",
+"license": "AGPL-3.0",
+"author": "brkurt",
+"source": "MakeHuman legacy AGPL master pack (dutch_baby_bonnet)",
+"trim": false
+},
+{
+"id": "egyptianhat",
+"name": "Egyptian headdress",
+"slot": "head",
+"license": "AGPL-3.0",
+"author": "MakeHuman community",
+"source": "MakeHuman legacy AGPL master pack (egyptianhat)",
+"trim": true
+},
+{
+"id": "elf_warrior",
+"name": "Elf Warrior",
+"slot": "outfit",
+"license": "AGPL-3.0",
+"author": "o4saken",
+"source": "MakeHuman legacy AGPL master pack (elf_warrior)",
+"trim": true
+},
+{
+"id": "elf_warrior_leg_outfit",
+"name": "Elf Warrior Leg outfit",
+"slot": "bottom",
+"license": "AGPL-3.0",
+"author": "o4saken",
+"source": "MakeHuman legacy AGPL master pack (elf_warrior_leg_outfit)",
+"trim": true
+},
+{
+"id": "elvs_frog_on_head1",
+"name": "Frog on the head",
+"slot": "head",
+"license": "AGPL-3.0",
+"author": "Elvaerwyn",
+"source": "MakeHuman legacy AGPL master pack (elvs_frog_on_head1)",
+"trim": true
+},
+{
+"id": "elvs_pumpkin_hallows_earrings1",
+"name": "Pumpkin earrings",
+"slot": "head",
+"license": "AGPL-3.0",
+"author": "Elvaerwyn",
+"source": "MakeHuman legacy AGPL master pack (elvs_pumpkin_hallows_earrings1)",
+"trim": true,
+"keepHair": true
+},
+{
+"id": "fangs",
+"name": "Fangs",
+"slot": "head",
+"license": "AGPL-3.0",
+"author": "callharvey3d",
+"source": "MakeHuman legacy AGPL master pack (fangs)",
+"trim": true,
+"keepHair": true
+},
+{
+"id": "fantasytail",
+"name": "Fantasy tail",
+"slot": "outfit",
+"license": "AGPL-3.0",
+"author": "MakeHuman community",
+"source": "MakeHuman legacy AGPL master pack (fantasytail)",
+"trim": false
+},
+{
+"id": "femal_muslim_head_cover_simple_hijab",
+"name": "Femal Muslim head cover simple hijab",
+"slot": "head",
+"license": "AGPL-3.0",
+"author": "abumeqbel",
+"source": "MakeHuman legacy AGPL master pack (femal_muslim_head_cover_simple_hijab)",
+"trim": false
+},
+{
+"id": "female_mulsim_dress_simple_abaya",
+"name": "Female Mulsim Dress Simple Abaya",
+"slot": "outfit",
+"license": "AGPL-3.0",
+"author": "abumeqbel",
+"source": "MakeHuman legacy AGPL master pack (female_mulsim_dress_simple_abaya)",
+"trim": false
+},
+{
+"id": "female_muslim_dress_modern_style_abaya",
+"name": "Female Muslim dress modern style Abaya",
+"slot": "outfit",
+"license": "AGPL-3.0",
+"author": "abumeqbel",
+"source": "MakeHuman legacy AGPL master pack (female_muslim_dress_modern_style_abaya)",
+"trim": false
+},
+{
+"id": "female_one_piece_swimsuit_2",
+"name": "Female one piece swimsuit 2",
+"slot": "outfit",
+"license": "AGPL-3.0",
+"author": "duarteemerich",
+"source": "MakeHuman legacy AGPL master pack (female_one_piece_swimsuit_2)",
+"trim": true
+},
+{
+"id": "femaleyogasuit",
+"name": "Yoga suit",
+"slot": "outfit",
+"license": "AGPL-3.0",
+"author": "MakeHuman community",
+"source": "MakeHuman legacy AGPL master pack (femaleyogasuit)",
+"trim": true
+},
+{
+"id": "fez",
+"name": "Fez",
+"slot": "head",
+"license": "AGPL-3.0",
+"author": "jujube",
+"source": "MakeHuman legacy AGPL master pack (fez)",
+"trim": false
+},
+{
+"id": "fswimsuit4",
+"name": "Swimsuit 4",
+"slot": "outfit",
+"license": "AGPL-3.0",
+"author": "MakeHuman community",
+"source": "MakeHuman legacy AGPL master pack (fswimsuit4)",
+"trim": false
+},
+{
+"id": "full_beard",
+"name": "Full beard",
+"slot": "head",
+"license": "AGPL-3.0",
+"author": "grinsegold",
+"source": "MakeHuman legacy AGPL master pack (full_beard)",
+"trim": true,
+"keepHair": true
+},
+{
+"id": "furrytail",
+"name": "Furry tail",
+"slot": "outfit",
+"license": "AGPL-3.0",
+"author": "MakeHuman community",
+"source": "MakeHuman legacy AGPL master pack (furrytail)",
+"trim": false
+},
+{
+"id": "genie_one",
+"name": "Genie outfit",
+"slot": "outfit",
+"license": "AGPL-3.0",
+"author": "brkurt",
+"source": "MakeHuman legacy AGPL master pack (genie_one)",
+"trim": true
+},
+{
+"id": "germanicviking_clothes",
+"name": "Germanicviking clothes",
+"slot": "outfit",
+"license": "AGPL-3.0",
+"author": "MakeHuman community",
+"source": "MakeHuman legacy AGPL master pack (germanicviking_clothes)",
+"trim": true
+},
+{
+"id": "gi_one",
+"name": "Martial arts gi",
+"slot": "outfit",
+"license": "AGPL-3.0",
+"author": "brkurt",
+"source": "MakeHuman legacy AGPL master pack (gi_one)",
+"trim": false
+},
+{
+"id": "glases_library_female",
+"name": "Library glasses (W)",
+"slot": "head",
+"license": "AGPL-3.0",
+"author": "frankyaye",
+"source": "MakeHuman legacy AGPL master pack (glases_library_female)",
+"trim": true,
+"keepHair": true
+},
+{
+"id": "glasses_library_male",
+"name": "Library glasses",
+"slot": "head",
+"license": "AGPL-3.0",
+"author": "frankyaye",
+"source": "MakeHuman legacy AGPL master pack (glasses_library_male)",
+"trim": true,
+"keepHair": true
+},
+{
+"id": "gogo_platform_boots",
+"name": "Gogo platform boots",
+"slot": "shoes",
+"license": "AGPL-3.0",
+"author": "scailman",
+"source": "MakeHuman legacy AGPL master pack (gogo_platform_boots)",
+"trim": true
+},
+{
+"id": "gothic_lolita_dress",
+"name": "Gothic Lolita Dress",
+"slot": "outfit",
+"license": "AGPL-3.0",
+"author": "reizibarrientos",
+"source": "MakeHuman legacy AGPL master pack (gothic_lolita_dress)",
+"trim": false
+},
+{
+"id": "guantes_de_cota_de_malla_chainmail_gloves",
+"name": "Chainmail gloves",
+"slot": "gloves",
+"license": "AGPL-3.0",
+"author": "javherre",
+"source": "MakeHuman legacy AGPL master pack (guantes_de_cota_de_malla_chainmail_gloves)",
+"trim": false
+},
+{
+"id": "hairmalecombover",
+"name": "Comb-over",
+"slot": "head",
+"license": "AGPL-3.0",
+"author": "MakeHuman community",
+"source": "MakeHuman legacy AGPL master pack (hairmalecombover)",
+"trim": false
+},
+{
+"id": "harveybow1",
+"name": "Hair bow",
+"slot": "head",
+"license": "AGPL-3.0",
+"author": "MakeHuman community",
+"source": "MakeHuman legacy AGPL master pack (harveybow1)",
+"trim": true,
+"keepHair": true
+},
+{
+"id": "harveycroptopsweater1",
+"name": "Crop sweater",
+"slot": "top",
+"license": "AGPL-3.0",
+"author": "MakeHuman community",
+"source": "MakeHuman legacy AGPL master pack (harveycroptopsweater1)",
+"trim": true
+},
+{
+"id": "harveyfairycostumev1",
+"name": "Fairy costume",
+"slot": "outfit",
+"license": "AGPL-3.0",
+"author": "callharvey3d",
+"source": "MakeHuman legacy AGPL master pack (harveyfairycostumev1)",
+"trim": false
+},
+{
+"id": "harveyfemalescrubbottoms2",
+"name": "Scrubs pants",
+"slot": "bottom",
+"license": "AGPL-3.0",
+"author": "MakeHuman community",
+"source": "MakeHuman legacy AGPL master pack (harveyfemalescrubbottoms2)",
+"trim": false
+},
+{
+"id": "harveyfemalescrubtop2",
+"name": "Scrubs top",
+"slot": "top",
+"license": "AGPL-3.0",
+"author": "MakeHuman community",
+"source": "MakeHuman legacy AGPL master pack (harveyfemalescrubtop2)",
+"trim": false
+},
+{
+"id": "harveyjackolantern",
+"name": "Jack-o-lantern head",
+"slot": "outfit",
+"license": "AGPL-3.0",
+"author": "MakeHuman community",
+"source": "MakeHuman legacy AGPL master pack (harveyjackolantern)",
+"trim": true
+},
+{
+"id": "harveymadscientistglovesv1",
+"name": "Mad scientist gloves",
+"slot": "gloves",
+"license": "AGPL-3.0",
+"author": "MakeHuman community",
+"source": "MakeHuman legacy AGPL master pack (harveymadscientistglovesv1)",
+"trim": false
+},
+{
+"id": "harveymohawk1",
+"name": "Mohawk",
+"slot": "head",
+"license": "AGPL-3.0",
+"author": "MakeHuman community",
+"source": "MakeHuman legacy AGPL master pack (harveymohawk1)",
+"trim": false
+},
+{
+"id": "harveypantsbootsv1",
+"name": "Pants with boots",
+"slot": "bottom",
+"license": "AGPL-3.0",
+"author": "MakeHuman community",
+"source": "MakeHuman legacy AGPL master pack (harveypantsbootsv1)",
+"trim": true
+},
+{
+"id": "harveypskirt01",
+"name": "Pleated skirt",
+"slot": "bottom",
+"license": "AGPL-3.0",
+"author": "MakeHuman community",
+"source": "MakeHuman legacy AGPL master pack (harveypskirt01)",
+"trim": true
+},
+{
+"id": "harveysaddleshoes1",
+"name": "Saddle shoes",
+"slot": "shoes",
+"license": "AGPL-3.0",
+"author": "MakeHuman community",
+"source": "MakeHuman legacy AGPL master pack (harveysaddleshoes1)",
+"trim": true
+},
+{
+"id": "harveysocks1",
+"name": "Socks",
+"slot": "shoes",
+"license": "AGPL-3.0",
+"author": "MakeHuman community",
+"source": "MakeHuman legacy AGPL master pack (harveysocks1)",
+"trim": true
+},
+{
+"id": "harveyspacecapev1",
+"name": "Space cape",
+"slot": "top",
+"license": "AGPL-3.0",
+"author": "callharvey3d",
+"source": "MakeHuman legacy AGPL master pack (harveyspacecapev1)",
+"trim": false
+},
+{
+"id": "harveyvestv1",
+"name": "Vest",
+"slot": "top",
+"license": "AGPL-3.0",
+"author": "MakeHuman community",
+"source": "MakeHuman legacy AGPL master pack (harveyvestv1)",
+"trim": true
+},
+{
+"id": "heartshirt",
+"name": "Heart shirt",
+"slot": "top",
+"license": "AGPL-3.0",
+"author": "MakeHuman community",
+"source": "MakeHuman legacy AGPL master pack (heartshirt)",
+"trim": false
+},
+{
+"id": "hermitess_one",
+"name": "Hermitess One",
+"slot": "outfit",
+"license": "AGPL-3.0",
+"author": "brkurt",
+"source": "MakeHuman legacy AGPL master pack (hermitess_one)",
+"trim": true
+},
+{
+"id": "heroheroine_gloves_1",
+"name": "Heroheroine gloves 1",
+"slot": "gloves",
+"license": "AGPL-3.0",
+"author": "MakeHuman community",
+"source": "MakeHuman legacy AGPL master pack (heroheroine_gloves_1)",
+"trim": false
+},
+{
+"id": "high_heels_library",
+"name": "High heels library",
+"slot": "shoes",
+"license": "AGPL-3.0",
+"author": "frankyaye",
+"source": "MakeHuman legacy AGPL master pack (high_heels_library)",
+"trim": false
+},
+{
+"id": "high_neck_swimsuit_2",
+"name": "High neck swimsuit 2",
+"slot": "outfit",
+"license": "AGPL-3.0",
+"author": "duarteemerich",
+"source": "MakeHuman legacy AGPL master pack (high_neck_swimsuit_2)",
+"trim": false
+},
+{
+"id": "high_neck_swimsuit_3",
+"name": "High neck swimsuit 3",
+"slot": "outfit",
+"license": "AGPL-3.0",
+"author": "duarteemerich",
+"source": "MakeHuman legacy AGPL master pack (high_neck_swimsuit_3)",
+"trim": false
+},
+{
+"id": "hockey_mask",
+"name": "Hockey mask",
+"slot": "head",
+"license": "AGPL-3.0",
+"author": "callharvey3d",
+"source": "MakeHuman legacy AGPL master pack (hockey_mask)",
+"trim": true
+},
+{
+"id": "hoodedcardigan",
+"name": "Hooded cardigan",
+"slot": "top",
+"license": "AGPL-3.0",
+"author": "MakeHuman community",
+"source": "MakeHuman legacy AGPL master pack (hoodedcardigan)",
+"trim": false
+},
+{
+"id": "hoop_earrings",
+"name": "Hoop Earrings",
+"slot": "head",
+"license": "AGPL-3.0",
+"author": "EWS",
+"source": "MakeHuman legacy AGPL master pack (hoop_earrings)",
+"trim": false,
+"keepHair": true
+},
+{
+"id": "horned_helmet",
+"name": "Horned helmet",
+"slot": "head",
+"license": "AGPL-3.0",
+"author": "MaciekG",
+"source": "MakeHuman legacy AGPL master pack (horned_helmet)",
+"trim": true
+},
+{
+"id": "industrial_piercing_left_ear",
+"name": "Industrial piercing (left ear)",
+"slot": "head",
+"license": "AGPL-3.0",
+"author": "EWS",
+"source": "MakeHuman legacy AGPL master pack (industrial_piercing_left_ear)",
+"trim": false,
+"keepHair": true
+},
+{
+"id": "industrial_piercing_right_ear",
+"name": "Industrial piercing (right ear)",
+"slot": "head",
+"license": "AGPL-3.0",
+"author": "EWS",
+"source": "MakeHuman legacy AGPL master pack (industrial_piercing_right_ear)",
+"trim": false,
+"keepHair": true
+},
+{
+"id": "jacketwithhide",
+"name": "Fur-trim jacket",
+"slot": "top",
+"license": "AGPL-3.0",
+"author": "sonntag78",
+"source": "MakeHuman legacy AGPL master pack (jacketwithhide)",
+"trim": true
+},
+{
+"id": "jammers_swimsuit_3",
+"name": "Jammers Swimsuit 3",
+"slot": "outfit",
+"license": "AGPL-3.0",
+"author": "blindsaypatten",
+"source": "MakeHuman legacy AGPL master pack (jammers_swimsuit_3)",
+"trim": false
+},
+{
+"id": "kimonacountry_costume",
+"name": "Country costume",
+"slot": "outfit",
+"license": "AGPL-3.0",
+"author": "MakeHuman community",
+"source": "MakeHuman legacy AGPL master pack (kimonacountry_costume)",
+"trim": false
+},
+{
+"id": "leather_armor",
+"name": "Leather Armor",
+"slot": "outfit",
+"license": "AGPL-3.0",
+"author": "MaciekG",
+"source": "MakeHuman legacy AGPL master pack (leather_armor)",
+"trim": true
+},
+{
+"id": "leather_boots",
+"name": "Leather Boots",
+"slot": "shoes",
+"license": "AGPL-3.0",
+"author": "MaciekG",
+"source": "MakeHuman legacy AGPL master pack (leather_boots)",
+"trim": true
+},
+{
+"id": "leather_helmet",
+"name": "Leather Helmet",
+"slot": "head",
+"license": "AGPL-3.0",
+"author": "MaciekG",
+"source": "MakeHuman legacy AGPL master pack (leather_helmet)",
+"trim": false
+},
+{
+"id": "leather_pants",
+"name": "Leather Pants",
+"slot": "bottom",
+"license": "AGPL-3.0",
+"author": "MaciekG",
+"source": "MakeHuman legacy AGPL master pack (leather_pants)",
+"trim": false
+},
+{
+"id": "leather_vest",
+"name": "Leather Vest",
+"slot": "top",
+"license": "AGPL-3.0",
+"author": "namuhekam",
+"source": "MakeHuman legacy AGPL master pack (leather_vest)",
+"trim": false
+},
+{
+"id": "leotard",
+"name": "Leotard",
+"slot": "outfit",
+"license": "AGPL-3.0",
+"author": "punkduck",
+"source": "MakeHuman legacy AGPL master pack (leotard)",
+"trim": false
+},
+{
+"id": "lip_piercing_gold_hoop",
+"name": "Lip piercing gold hoop",
+"slot": "head",
+"license": "AGPL-3.0",
+"author": "Mayhem281",
+"source": "MakeHuman legacy AGPL master pack (lip_piercing_gold_hoop)",
+"trim": false,
+"keepHair": true
+},
+{
+"id": "lip_piercing_silver_hoop",
+"name": "Lip piercing silver hoop",
+"slot": "head",
+"license": "AGPL-3.0",
+"author": "Mayhem281",
+"source": "MakeHuman legacy AGPL master pack (lip_piercing_silver_hoop)",
+"trim": false,
+"keepHair": true
+},
+{
+"id": "long_sleeve_leotard",
+"name": "Long Sleeve Leotard",
+"slot": "outfit",
+"license": "AGPL-3.0",
+"author": "duarteemerich",
+"source": "MakeHuman legacy AGPL master pack (long_sleeve_leotard)",
+"trim": true
+},
+{
+"id": "loosed_tshirt",
+"name": "Loosed tshirt",
+"slot": "top",
+"license": "AGPL-3.0",
+"author": "MakeHuman community",
+"source": "MakeHuman legacy AGPL master pack (loosed_tshirt)",
+"trim": false
+},
+{
+"id": "low_poly_beanie",
+"name": "Low poly Beanie",
+"slot": "head",
+"license": "AGPL-3.0",
+"author": "sonntag78",
+"source": "MakeHuman legacy AGPL master pack (low_poly_beanie)",
+"trim": false
+},
+{
+"id": "lowheeled_boots",
+"name": "Lowheeled boots",
+"slot": "shoes",
+"license": "AGPL-3.0",
+"author": "MakeHuman community",
+"source": "MakeHuman legacy AGPL master pack (lowheeled_boots)",
+"trim": false
+},
+{
+"id": "luchador_mask",
+"name": "Luchador mask",
+"slot": "head",
+"license": "AGPL-3.0",
+"author": "learning",
+"source": "MakeHuman legacy AGPL master pack (luchador_mask)",
+"trim": false
+},
+{
+"id": "makeup_masque",
+"name": "Makeup Masque",
+"slot": "head",
+"license": "AGPL-3.0",
+"author": "badwolf",
+"source": "MakeHuman legacy AGPL master pack (makeup_masque)",
+"trim": false
+},
+{
+"id": "male_arabic_dress_white_simple",
+"name": "Male Arabic Dress White Simple",
+"slot": "outfit",
+"license": "AGPL-3.0",
+"author": "abumeqbel",
+"source": "MakeHuman legacy AGPL master pack (male_arabic_dress_white_simple)",
+"trim": false
+},
+{
+"id": "male_arabic_head_cover_3eqal",
+"name": "Male Arabic Head Cover '3eqal'",
+"slot": "head",
+"license": "AGPL-3.0",
+"author": "abumeqbel",
+"source": "MakeHuman legacy AGPL master pack (male_arabic_head_cover_3eqal)",
+"trim": true
+},
+{
+"id": "male_soldier_chainmail_skirt",
+"name": "Male Soldier Chainmail Skirt",
+"slot": "bottom",
+"license": "AGPL-3.0",
+"author": "Robitron",
+"source": "MakeHuman legacy AGPL master pack (male_soldier_chainmail_skirt)",
+"trim": true
+},
+{
+"id": "mars_suit",
+"name": "Mars Suit",
+"slot": "outfit",
+"license": "AGPL-3.0",
+"author": "grinsegold",
+"source": "MakeHuman legacy AGPL master pack (mars_suit)",
+"trim": true
+},
+{
+"id": "mermaid",
+"name": "Mermaid",
+"slot": "outfit",
+"license": "AGPL-3.0",
+"author": "grinsegold",
+"source": "MakeHuman legacy AGPL master pack (mermaid)",
+"trim": false
+},
+{
+"id": "mesh_shirt",
+"name": "Mesh shirt",
+"slot": "top",
+"license": "AGPL-3.0",
+"author": "EWS",
+"source": "MakeHuman legacy AGPL master pack (mesh_shirt)",
+"trim": false
+},
+{
+"id": "metalanc",
+"name": "Metal armour",
+"slot": "outfit",
+"license": "AGPL-3.0",
+"author": "JALdMIC",
+"source": "MakeHuman legacy AGPL master pack (metalanc)",
+"trim": true
+},
+{
+"id": "military_poncho_hood_up",
+"name": "Military Poncho (Hood Up)",
+"slot": "top",
+"license": "AGPL-3.0",
+"author": "brkurt",
+"source": "MakeHuman legacy AGPL master pack (military_poncho_hood_up)",
+"trim": false
+},
+{
+"id": "mini_denin_skirt",
+"name": "Mini Denin Skirt",
+"slot": "bottom",
+"license": "AGPL-3.0",
+"author": "scsouza",
+"source": "MakeHuman legacy AGPL master pack (mini_denin_skirt)",
+"trim": true
+},
+{
+"id": "mini_skirt_01",
+"name": "Mini Skirt 01",
+"slot": "bottom",
+"license": "AGPL-3.0",
+"author": "frankyaye",
+"source": "MakeHuman legacy AGPL master pack (mini_skirt_01)",
+"trim": true
+},
+{
+"id": "mini_skirt_02",
+"name": "Mini Skirt 02",
+"slot": "bottom",
+"license": "AGPL-3.0",
+"author": "frankyaye",
+"source": "MakeHuman legacy AGPL master pack (mini_skirt_02)",
+"trim": true
+},
+{
+"id": "mini_skirt_03",
+"name": "Mini Skirt 03",
+"slot": "bottom",
+"license": "AGPL-3.0",
+"author": "frankyaye",
+"source": "MakeHuman legacy AGPL master pack (mini_skirt_03)",
+"trim": true
+},
+{
+"id": "mmafighting_gloves",
+"name": "MMA gloves",
+"slot": "gloves",
+"license": "AGPL-3.0",
+"author": "MakeHuman community",
+"source": "MakeHuman legacy AGPL master pack (mmafighting_gloves)",
+"trim": true
+},
+{
+"id": "moustache",
+"name": "Moustache",
+"slot": "head",
+"license": "AGPL-3.0",
+"author": "grinsegold",
+"source": "MakeHuman legacy AGPL master pack (moustache)",
+"trim": true,
+"keepHair": true
+},
+{
+"id": "muay_thai_ankle_support",
+"name": "Ankle supports",
+"slot": "bottom",
+"license": "AGPL-3.0",
+"author": "jethro",
+"source": "MakeHuman legacy AGPL master pack (muay_thai_ankle_support)",
+"trim": false
+},
+{
+"id": "mycenaean_tunic",
+"name": "Mycenaean Tunic",
+"slot": "top",
+"license": "AGPL-3.0",
+"author": "WDG",
+"source": "MakeHuman legacy AGPL master pack (mycenaean_tunic)",
+"trim": true
+},
+{
+"id": "newsboy_cap",
+"name": "Newsboy cap",
+"slot": "head",
+"license": "AGPL-3.0",
+"author": "jujube",
+"source": "MakeHuman legacy AGPL master pack (newsboy_cap)",
+"trim": false
+},
+{
+"id": "nvarr_boot",
+"name": "Boots",
+"slot": "shoes",
+"license": "AGPL-3.0",
+"author": "MakeHuman community",
+"source": "MakeHuman legacy AGPL master pack (nvarr_boot)",
+"trim": true
+},
+{
+"id": "optical_glasses",
+"name": "Optical Glasses",
+"slot": "head",
+"license": "AGPL-3.0",
+"author": "kwnet_at",
+"source": "MakeHuman legacy AGPL master pack (optical_glasses)",
+"trim": true,
+"keepHair": true
+},
+{
+"id": "pantyhose01",
+"name": "Pantyhose",
+"slot": "bottom",
+"license": "AGPL-3.0",
+"author": "kwnet_at",
+"source": "MakeHuman legacy AGPL master pack (pantyhose01)",
+"trim": false
+},
+{
+"id": "parthian_head_covering",
+"name": "Parthian Head Covering",
+"slot": "head",
+"license": "AGPL-3.0",
+"author": "brkurt",
+"source": "MakeHuman legacy AGPL master pack (parthian_head_covering)",
+"trim": false
+},
+{
+"id": "peeptoe_boot",
+"name": "Peeptoe boot",
+"slot": "shoes",
+"license": "AGPL-3.0",
+"author": "grinsegold",
+"source": "MakeHuman legacy AGPL master pack (peeptoe_boot)",
+"trim": true
+},
+{
+"id": "pepperthat",
+"name": "Hat",
+"slot": "head",
+"license": "AGPL-3.0",
+"author": "MakeHuman community",
+"source": "MakeHuman legacy AGPL master pack (pepperthat)",
+"trim": true
+},
+{
+"id": "peppertsocks_and_bracelets",
+"name": "Socks and bracelets",
+"slot": "shoes",
+"license": "AGPL-3.0",
+"author": "MakeHuman community",
+"source": "MakeHuman legacy AGPL master pack (peppertsocks_and_bracelets)",
+"trim": false
+},
+{
+"id": "pink_fuzzy_bathrobe_with_pink_clogs",
+"name": "Pink Fuzzy Bathrobe with Pink Clogs",
+"slot": "outfit",
+"license": "AGPL-3.0",
+"author": "brkurt",
+"source": "MakeHuman legacy AGPL master pack (pink_fuzzy_bathrobe_with_pink_clogs)",
+"trim": false
+},
+{
+"id": "pirate_boots_female_by_rico_cilliers",
+"name": "Pirate boots female by Rico Cilliers",
+"slot": "shoes",
+"license": "AGPL-3.0",
+"author": "grinsegold",
+"source": "MakeHuman legacy AGPL master pack (pirate_boots_female_by_rico_cilliers)",
+"trim": true
+},
+{
+"id": "preppy_blouse",
+"name": "Preppy blouse",
+"slot": "top",
+"license": "AGPL-3.0",
+"author": "reizibarrientos",
+"source": "MakeHuman legacy AGPL master pack (preppy_blouse)",
+"trim": false
+},
+{
+"id": "purpleonepieceswimsuit",
+"name": "One-piece swimsuit",
+"slot": "outfit",
+"license": "AGPL-3.0",
+"author": "MakeHuman community",
+"source": "MakeHuman legacy AGPL master pack (purpleonepieceswimsuit)",
+"trim": false
+},
+{
+"id": "red_skirt",
+"name": "Red skirt",
+"slot": "bottom",
+"license": "AGPL-3.0",
+"author": "reizibarrientos",
+"source": "MakeHuman legacy AGPL master pack (red_skirt)",
+"trim": false
+},
+{
+"id": "renaissance_oval_veil_and_wimple",
+"name": "Renaissance Oval Veil and Wimple",
+"slot": "head",
+"license": "AGPL-3.0",
+"author": "brkurt",
+"source": "MakeHuman legacy AGPL master pack (renaissance_oval_veil_and_wimple)",
+"trim": false
+},
+{
+"id": "rucksack_backpack",
+"name": "Rucksack / backpack",
+"slot": "outfit",
+"license": "AGPL-3.0",
+"author": "FrogT",
+"source": "MakeHuman legacy AGPL master pack (rucksack_backpack)",
+"trim": false
+},
+{
+"id": "sailorfuku_skirt",
+"name": "Sailorfuku skirt",
+"slot": "bottom",
+"license": "AGPL-3.0",
+"author": "MakeHuman community",
+"source": "MakeHuman legacy AGPL master pack (sailorfuku_skirt)",
+"trim": false
+},
+{
+"id": "scarf",
+"name": "Scarf",
+"slot": "head",
+"license": "AGPL-3.0",
+"author": "jujube",
+"source": "MakeHuman legacy AGPL master pack (scarf)",
+"trim": false,
+"keepHair": true
+},
+{
+"id": "scruffy_beard",
+"name": "Scruffy Beard",
+"slot": "head",
+"license": "AGPL-3.0",
+"author": "WDG",
+"source": "MakeHuman legacy AGPL master pack (scruffy_beard)",
+"trim": true,
+"keepHair": true
+},
+{
+"id": "security_guard_shirt",
+"name": "Security Guard Shirt",
+"slot": "top",
+"license": "AGPL-3.0",
+"author": "SonAmyFan362",
+"source": "MakeHuman legacy AGPL master pack (security_guard_shirt)",
+"trim": false
+},
+{
+"id": "semitransparent_water_boots",
+"name": "Semitransparent water boots",
+"slot": "shoes",
+"license": "AGPL-3.0",
+"author": "scailman",
+"source": "MakeHuman legacy AGPL master pack (semitransparent_water_boots)",
+"trim": true
+},
+{
+"id": "septum_ring",
+"name": "Septum Ring",
+"slot": "head",
+"license": "AGPL-3.0",
+"author": "EWS",
+"source": "MakeHuman legacy AGPL master pack (septum_ring)",
+"trim": false,
+"keepHair": true
+},
+{
+"id": "short_sleeve_leotard",
+"name": "Short Sleeve Leotard",
+"slot": "outfit",
+"license": "AGPL-3.0",
+"author": "duarteemerich",
+"source": "MakeHuman legacy AGPL master pack (short_sleeve_leotard)",
+"trim": false
+},
+{
+"id": "side_bow_with_crude_texture",
+"name": "Side bow with crude texture",
+"slot": "head",
+"license": "AGPL-3.0",
+"author": "flashlight",
+"source": "MakeHuman legacy AGPL master pack (side_bow_with_crude_texture)",
+"trim": true,
+"keepHair": true
+},
+{
+"id": "simple_pants",
+"name": "Simple Pants",
+"slot": "bottom",
+"license": "AGPL-3.0",
+"author": "vitalemarco",
+"source": "MakeHuman legacy AGPL master pack (simple_pants)",
+"trim": false
+},
+{
+"id": "simple_semitransparent_blue_water_boots",
+"name": "Simple semitransparent blue water boots",
+"slot": "shoes",
+"license": "AGPL-3.0",
+"author": "Jens1099",
+"source": "MakeHuman legacy AGPL master pack (simple_semitransparent_blue_water_boots)",
+"trim": false
+},
+{
+"id": "simple_shorts",
+"name": "Simple Shorts",
+"slot": "bottom",
+"license": "AGPL-3.0",
+"author": "KuraiWolf",
+"source": "MakeHuman legacy AGPL master pack (simple_shorts)",
+"trim": false
+},
+{
+"id": "skintight_body_suit_female",
+"name": "Skintight Body Suit (Female)",
+"slot": "outfit",
+"license": "AGPL-3.0",
+"author": "TioMegamanX",
+"source": "MakeHuman legacy AGPL master pack (skintight_body_suit_female)",
+"trim": true
+},
+{
+"id": "skirt",
+"name": "Skirt",
+"slot": "bottom",
+"license": "AGPL-3.0",
+"author": "Manywars",
+"source": "MakeHuman legacy AGPL master pack (skirt)",
+"trim": false
+},
+{
+"id": "snaketail",
+"name": "Snake tail",
+"slot": "outfit",
+"license": "AGPL-3.0",
+"author": "MakeHuman community",
+"source": "MakeHuman legacy AGPL master pack (snaketail)",
+"trim": false
+},
+{
+"id": "spartan_gaunlet_gloves",
+"name": "Spartan Gaunlet & Gloves",
+"slot": "gloves",
+"license": "AGPL-3.0",
+"author": "brkurt",
+"source": "MakeHuman legacy AGPL master pack (spartan_gaunlet_gloves)",
+"trim": false
+},
+{
+"id": "spartan_warrior_cape",
+"name": "Spartan Warrior Cape",
+"slot": "head",
+"license": "AGPL-3.0",
+"author": "brkurt",
+"source": "MakeHuman legacy AGPL master pack (spartan_warrior_cape)",
+"trim": true
+},
+{
+"id": "spartan_warrior_greves",
+"name": "Spartan Warrior Greves",
+"slot": "bottom",
+"license": "AGPL-3.0",
+"author": "brkurt",
+"source": "MakeHuman legacy AGPL master pack (spartan_warrior_greves)",
+"trim": false
+},
+{
+"id": "speed_swim_high_cut_one",
+"name": "Speed Swim High Cut One",
+"slot": "outfit",
+"license": "AGPL-3.0",
+"author": "brkurt",
+"source": "MakeHuman legacy AGPL master pack (speed_swim_high_cut_one)",
+"trim": true
+},
+{
+"id": "speed_swim_high_cut_two",
+"name": "Speed Swim High Cut Two",
+"slot": "outfit",
+"license": "AGPL-3.0",
+"author": "brkurt",
+"source": "MakeHuman legacy AGPL master pack (speed_swim_high_cut_two)",
+"trim": false
+},
+{
+"id": "steampunkgoth_jacket",
+"name": "Steampunkgoth jacket",
+"slot": "top",
+"license": "AGPL-3.0",
+"author": "MakeHuman community",
+"source": "MakeHuman legacy AGPL master pack (steampunkgoth_jacket)",
+"trim": false
+},
+{
+"id": "stockings",
+"name": "Stockings",
+"slot": "bottom",
+"license": "AGPL-3.0",
+"author": "JALdMIC",
+"source": "MakeHuman legacy AGPL master pack (stockings)",
+"trim": true
+},
+{
+"id": "stockings_01",
+"name": "Stockings 01",
+"slot": "bottom",
+"license": "AGPL-3.0",
+"author": "frankyaye",
+"source": "MakeHuman legacy AGPL master pack (stockings_01)",
+"trim": false
+},
+{
+"id": "stockings_02",
+"name": "Stockings 02",
+"slot": "bottom",
+"license": "AGPL-3.0",
+"author": "frankyaye",
+"source": "MakeHuman legacy AGPL master pack (stockings_02)",
+"trim": true
+},
+{
+"id": "striped_shirt",
+"name": "Striped Shirt",
+"slot": "top",
+"license": "AGPL-3.0",
+"author": "EWS",
+"source": "MakeHuman legacy AGPL master pack (striped_shirt)",
+"trim": true
+},
+{
+"id": "stripes_swimsuit",
+"name": "Stripes swimsuit",
+"slot": "outfit",
+"license": "AGPL-3.0",
+"author": "duarteemerich",
+"source": "MakeHuman legacy AGPL master pack (stripes_swimsuit)",
+"trim": true
+},
+{
+"id": "summer_dress_one",
+"name": "Summer Dress One",
+"slot": "outfit",
+"license": "AGPL-3.0",
+"author": "brkurt",
+"source": "MakeHuman legacy AGPL master pack (summer_dress_one)",
+"trim": false
+},
+{
+"id": "tie_1_female",
+"name": "Tie 1 Female",
+"slot": "top",
+"license": "AGPL-3.0",
+"author": "frankyaye",
+"source": "MakeHuman legacy AGPL master pack (tie_1_female)",
+"trim": true
+},
+{
+"id": "tie_1_male",
+"name": "Tie 1 Male",
+"slot": "top",
+"license": "AGPL-3.0",
+"author": "frankyaye",
+"source": "MakeHuman legacy AGPL master pack (tie_1_male)",
+"trim": true
+},
+{
+"id": "tie_dye_shirt_for_females",
+"name": "Tie dye shirt for females",
+"slot": "top",
+"license": "AGPL-3.0",
+"author": "Mayhem281",
+"source": "MakeHuman legacy AGPL master pack (tie_dye_shirt_for_females)",
+"trim": false
+},
+{
+"id": "tight_pants",
+"name": "Tight Pants",
+"slot": "bottom",
+"license": "AGPL-3.0",
+"author": "naim_abbassi",
+"source": "MakeHuman legacy AGPL master pack (tight_pants)",
+"trim": true
+},
+{
+"id": "top_01",
+"name": "Top 01",
+"slot": "top",
+"license": "AGPL-3.0",
+"author": "frankyaye",
+"source": "MakeHuman legacy AGPL master pack (top_01)",
+"trim": true
+},
+{
+"id": "topboots_one",
+"name": "Riding boots",
+"slot": "shoes",
+"license": "AGPL-3.0",
+"author": "learning",
+"source": "MakeHuman legacy AGPL master pack (topboots_one)",
+"trim": false
+},
+{
+"id": "topboots_two",
+"name": "Riding boots 2",
+"slot": "shoes",
+"license": "AGPL-3.0",
+"author": "learning",
+"source": "MakeHuman legacy AGPL master pack (topboots_two)",
+"trim": true
+},
+{
+"id": "traje_cota_de_malla_cabeza_headmail_chain_suit",
+"name": "Chainmail suit with hood",
+"slot": "outfit",
+"license": "AGPL-3.0",
+"author": "javherre",
+"source": "MakeHuman legacy AGPL master pack (traje_cota_de_malla_cabeza_headmail_chain_suit)",
+"trim": true
+},
+{
+"id": "traje_cota_de_malla_chainmail_suit",
+"name": "Chainmail suit",
+"slot": "outfit",
+"license": "AGPL-3.0",
+"author": "javherre",
+"source": "MakeHuman legacy AGPL master pack (traje_cota_de_malla_chainmail_suit)",
+"trim": true
+},
+{
+"id": "tube_top_funky_colors",
+"name": "Tube top funky colors",
+"slot": "top",
+"license": "AGPL-3.0",
+"author": "skalldyrssuppe",
+"source": "MakeHuman legacy AGPL master pack (tube_top_funky_colors)",
+"trim": true
+},
+{
+"id": "uncle_joshis_hat",
+"name": "Old hat",
+"slot": "head",
+"license": "AGPL-3.0",
+"author": "MakeHuman community",
+"source": "MakeHuman legacy AGPL master pack (uncle_joshis_hat)",
+"trim": false
+},
+{
+"id": "ushanka",
+"name": "Ushanka",
+"slot": "head",
+"license": "AGPL-3.0",
+"author": "JALdMIC",
+"source": "MakeHuman legacy AGPL master pack (ushanka)",
+"trim": false
+},
+{
+"id": "vanherpenlikepants",
+"name": "Sculpted pants",
+"slot": "bottom",
+"license": "AGPL-3.0",
+"author": "susuexp",
+"source": "MakeHuman legacy AGPL master pack (vanherpenlikepants)",
+"trim": false
+},
+{
+"id": "vanherpenliketop",
+"name": "Sculpted top",
+"slot": "top",
+"license": "AGPL-3.0",
+"author": "susuexp",
+"source": "MakeHuman legacy AGPL master pack (vanherpenliketop)",
+"trim": false
+},
+{
+"id": "vanherpenliketop2",
+"name": "Sculpted top 2",
+"slot": "top",
+"license": "AGPL-3.0",
+"author": "susuexp",
+"source": "MakeHuman legacy AGPL master pack (vanherpenliketop2)",
+"trim": false
+},
+{
+"id": "victorias_celtic_secret_one",
+"name": "Celtic outfit",
+"slot": "outfit",
+"license": "AGPL-3.0",
+"author": "MakeHuman community",
+"source": "MakeHuman legacy AGPL master pack (victorias_celtic_secret_one)",
+"trim": true
+},
+{
+"id": "viking_dress",
+"name": "Viking dress",
+"slot": "outfit",
+"license": "AGPL-3.0",
+"author": "Aethelraed_Unraed",
+"source": "MakeHuman legacy AGPL master pack (viking_dress)",
+"trim": true
+},
+{
+"id": "water_polo_swimsuit_1",
+"name": "Water polo swimsuit 1",
+"slot": "outfit",
+"license": "AGPL-3.0",
+"author": "duarteemerich",
+"source": "MakeHuman legacy AGPL master pack (water_polo_swimsuit_1)",
+"trim": false
+},
+{
+"id": "watter_polo_cap",
+"name": "Water polo cap",
+"slot": "head",
+"license": "AGPL-3.0",
+"author": "duarteemerich",
+"source": "MakeHuman legacy AGPL master pack (watter_polo_cap)",
+"trim": true
+},
+{
+"id": "wedding_ring",
+"name": "Wedding Ring",
+"slot": "head",
+"license": "AGPL-3.0",
+"author": "MargaretToigo",
+"source": "MakeHuman legacy AGPL master pack (wedding_ring)",
+"trim": false,
+"keepHair": true
+},
+{
+"id": "wizard_hat",
+"name": "Wizard Hat",
+"slot": "head",
+"license": "AGPL-3.0",
+"author": "MaciekG",
+"source": "MakeHuman legacy AGPL master pack (wizard_hat)",
+"trim": true
+},
+{
+"id": "wizard_robe",
+"name": "Wizard Robe",
+"slot": "outfit",
+"license": "AGPL-3.0",
+"author": "MaciekG",
+"source": "MakeHuman legacy AGPL master pack (wizard_robe)",
+"trim": false
+},
+{
+"id": "workingsuit",
+"name": "Work suit",
+"slot": "outfit",
+"license": "AGPL-3.0",
+"author": "MakeHuman community",
+"source": "MakeHuman legacy AGPL master pack (workingsuit)",
+"trim": true
+},
+{
+"id": "wrestling_suit",
+"name": "Wrestling singlet",
+"slot": "outfit",
+"license": "AGPL-3.0",
+"author": "learning",
+"source": "MakeHuman legacy AGPL master pack (wrestling_suit)",
+"trim": true
+},
+{
+"id": "zgenericswimsuit",
+"name": "Swimsuit",
+"slot": "outfit",
+"license": "AGPL-3.0",
+"author": "MakeHuman community",
+"source": "MakeHuman legacy AGPL master pack (zgenericswimsuit)",
+"trim": true
+}
+]
